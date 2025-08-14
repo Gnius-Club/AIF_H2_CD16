@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 16: Ullr</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 16:Ullr</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Integrar las competencias de análisis crítico, diseño ético y comunicación estratégica para desarrollar y presentar una propuesta de acción frente a un dilema complejo del mundo digital.</li>
+                                        <li>Sintetizar conceptos de marca personal, reputación, ética de IA, neuroderechos y economía algorítmica.</li>
+                                        <li>Aplicar frameworks de análisis a un caso complejo.</li>
+                                        <li>Diseñar una propuesta de valor integral para un futuro profesional y ciudadano.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Análisis multidimensional del caso "Innovatec", evaluando marca, arquitectura ética y economía algorítmica.</li>
+                                        <li>Pitch final de 3 minutos presentando una decisión justificada (apoyar, condicionar o rechazar) sobre la startup.</li>
+                                        <li>"Manifiesto Digital" personal en formato de tweet, resumiendo el compromiso del estudiante como ciudadano digital estratégico.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                        <li>Cuadernos u hojas para escribir.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar una visión panorámica de todo el semestre a través de una dinámica de síntesis.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: El Ranking Relámpago Final.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una vista desde la estratosfera. Hemos cubierto mucho terreno. En pantalla tienen cuatro grandes áreas que hemos explorado:1. Marca Personal y Reputación, 2. Derechos Digitales y Geopolítica, 3. Arquitectura Ética de la IA, 4. Neuroética y Autonomía Mental.En equipos, ordenen del más al menos impactante para su futuro personal y profesional en los próximos cinco años. El valor no está en el orden, está en la justificación de su estrategia”.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Excelente. Este debate demuestra que ya no ven estos temas de forma aislada, sino como un sistema interconectado. Hoy no vamos a aprender un concepto nuevo. Hoy es la prueba final. Van a integrar todo su arsenal de frameworks, análisis crítico y pensamiento estratégico para resolver un caso que pondrá a prueba todas sus competencias. Bienvenidos a la misión final."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Ullr.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. La clave final es:Misión Ullr. ⚡️ Ada no les presentará un tema nuevo. Les hará una serie de preguntas socráticas diseñadas para que ustedes mismos sinteticen los principios clave que han aprendido a lo largo de este viaje. Es su examen final de autoconciencia estratégica.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto integrador final que combina dilemas de marca personal, ética de la IA y derechos digitales.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Capstone Challenge: La Beca 'Prometheus' - El Dilema Final.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Este es su Capstone Challenge. La prestigiosa Beca 'Prometheus' busca al joven líder que mejor entienda el futuro de la tecnología y la sociedad. La etapa final no es un examen, es un caso práctico. Los finalistas deben analizar a 'Innovatec', una startup de IA que ha creado una app de tutoría personalizada que está mejorando radicalmente las calificaciones de los estudiantes. <br><br>El dilema: La aplicación es increíblemente efectiva, pero su modelo de negocio se basa en analizar los patrones de aprendizaje y los estados emocionales de los estudiantes para vender perfiles de 'potencial de aprendizaje' a universidades y empresas. <br><br> Su misión como finalistas: preparar un pitch de 3 minutos para el comité de la beca, donde deben decidir si apoyan, condicionan o rechazan a Innovatec como un modelo para el futuro de la educación.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Análisis Multidimensional del Caso.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, tienen 5 minutos para analizar el caso usando un framework multidimensional. Respondan a estas 3 preguntas en una hoja: 
+                                <ol>
+                                    <li>Análisis de Marca y Reputación: Como futuro profesional, ¿asociarte con Innovatec fortalece o debilita tu marca personal? ¿Cuáles son los riesgos y beneficios para tu reputación?</li> 
+                                    <li>Análisis de Arquitectura Ética: ¿Qué 'neuroderechos' está violando o poniendo en riesgo la aplicación? ¿Qué sesgos podrían surgir si los datos de 'potencial' solo se basan en ciertos estilos de aprendizaje?</li> 
+                                    <li>Análisis de Economía Algorítmica: ¿Quién gana realmente con este modelo? ¿El estudiante, la startup o las corporaciones que compran los datos? ¿Es un modelo justo?</li>
+                                </ol> 
+                                 Utilicen su análisis para fundamentar su decisión final.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: El Pitch Final.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Es hora del pitch. Un vocero de cada equipo presentará su veredicto y su argumento al comité. Tienen 90 segundos. Deben empezar con una declaración clara: 'Nuestro equipo decide [apoyar/condicionar/rechazar] a Innovatec'. Luego, usen su análisis para justificar esa decisión, demostrando que entienden las implicaciones desde todos los ángulos: personal, ético y económico. Este es su momento para brillar como estrategas."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar todo el aprendizaje del semestre en un manifiesto personal de ciudadanía digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Ticket de Salida: Mi Manifiesto Digital.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para cerrar, no un takeaway, sino un manifiesto. Redacten un tweet que no resuma la clase, sino su compromiso como ciudadanos digitales estratégicos de ahora en adelante. <br>📣Ejemplo del maestro: Mi ciudadanía digital será un acto de diseño consciente: construiré mi marca con intención, auditaré los sistemas con ojo crítico y defenderé la soberanía de la mente humana como mi derecho fundamental. #CiudadanoEstratégico <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su manifiesto con un compañero. Escuchen su compromiso. Reconozcan el camino que han recorrido juntos".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 11. Cierre de Ciclo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no resolvieron un caso, demostraron su capacidad para navegar la complejidad del siglo XXI. Han pasado de ser usuarios a ser analistas, arquitectos y estrategas. Las herramientas que han forjado aquí son suyas para siempre. Utilícelas para construir un futuro más justo e inteligente. Misión final completada. Con honores. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
